@@ -6,7 +6,7 @@
   @apply flex-1 border border-transparent rounded-lg text-center text-gray-400;
   transition: border-color 0.3s ease,color 0.3s ease;
 }
-.nav-item:is(:hover,:active,.active,){
+.nav-item:is(:hover , :active , .active){
   @apply border-(--p-primary-500) text-(--p-primary-500) bg-[#2A2C30];
 }
 

@@ -31,6 +31,7 @@ html
   scroll-behavior: smooth;
 }
 body {
+  
   background-color: #212428;
   /* height: 200vh; */
   @apply font-[Montserrat];

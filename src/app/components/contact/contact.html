@@ -1,30 +1,58 @@
-<section class="container mx-auto py-8 px-5">
-    <h1
-        class="text-3xl md:text-5xl text-center font-semibold text-(--main) mb-12">let's
-        get in touch</h1>
-    <section class="contact flex flex-col items-center  gap-6  rounded-2xl">
-        <div class="form-contact md:w-[50%] self-stretch md:self-center rounded-2xl">
-            <form class="w-full">
-                <input type="text" placeholder="Your Name" />
-                <input type="email" placeholder="Your Email" />
-                <textarea placeholder="Your Message"></textarea>
-                <button pButton="submit">Send Message</button>
-            </form>
-        </div>
+<section id="contact" class="container mx-auto py-4 px-5">
 
-        <div class="contact-info">
-            <div class="social flex text-white gap-1 sm:gap-4 justify-center">
-                <a href="https://www.facebook.com/share/14Vv8gQx3vK/"
-                    target="_blank"><i class="pi pi-facebook"></i></a>
-                <a href="https://www.linkedin.com/in/elabsawy-mostafa/"
-                    target="_blank"><i class="pi pi-linkedin"></i></a>
-                <a href="https://github.com/Mostafa-Elabsawy" target="_blank"><i
-                        class="pi pi-github"></i></a>
-                <a href="mailto:mostfaelabsawy@gmail.com" target="_blank"><i
-                        class="pi pi-at"></i></a>
-                <a href="https://wa.me/201557567617" target="_blank"><i
-                        class="pi pi-whatsapp"></i></a>
+    <h1 class="text-3xl md:text-5xl text-center font-semibold text-(--main) mb-12">Get in Touch</h1>
+    <div class=" mx-auto  grid md:grid-cols-2 gap-10 md:gap-16 items-start">
+
+        <div class="text-left border-0   text-3xl md:text-4xl lg:text-4xl xl:text-5xl"  >
+            <h2 class="text-(--main) font-semibold  leading-[1.15]">
+                Have a project in mind?<br />
+                <span class="text-(--p-primary-500)">Let's build it together</span>
+            </h2>
+
+            <p class="text-gray-400 mt-4 text-base max-w-[50ch]">
+                Open to junior FrontEnd roles, internships, and freelance FullStack opportunities. The fastest
+                way to reach me is email or WhatsApp.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-4">
+                <a href="mailto:mostafaelabsawy9@gmail.com" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg font-medium text-sm transition duration-200 bg-(--p-primary-500) text-white hover:brightness-110 active:scale-[0.98]">Email
+                    Me</a>
+                <a href="https://drive.google.com/uc?export=download&id=1qFwPFJyLHTeSbahOWSOcg94s68px6VIY" download="Mostafa-Elabsawy-CV.pdf" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg font-medium text-sm transition duration-200 bg-transparent border border-(--p-primary-500) text-(--p-primary-500) hover:bg-(--p-primary-500)/10">Download
+                    CV</a>
+            </div>
+
+            <div class="mt-12 flex gap-3.5">
+                <a href="https://github.com/Mostafa-Elabsawy" target="_blank" rel="noopener" aria-label="GitHub" class="w-12 h-12 flex items-center justify-center rounded-[10px] bg-[#2a2d32] shadow-[0px_0px_15px_#ffffff1c] text-white text-[1.4rem] transition-transform duration-200 hover:-translate-y-1.5 hover:text-(--p-primary-500)">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/elabsawy-mostafa/" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-12 h-12 flex items-center justify-center rounded-[10px] bg-[#2a2d32] shadow-[0px_0px_15px_#ffffff1c] text-white text-[1.4rem] transition-transform duration-200 hover:-translate-y-1.5 hover:text-(--p-primary-500)">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:mostafaelabsawy9@gmail.com" aria-label="Email" class="w-12 h-12 flex items-center justify-center rounded-[10px] bg-[#2a2d32] shadow-[0px_0px_15px_#ffffff1c] text-white text-[1.4rem] transition-transform duration-200 hover:-translate-y-1.5 hover:text-(--p-primary-500)">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="https://wa.me/+20157567617" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-12 h-12 flex items-center justify-center rounded-[10px] bg-[#2a2d32] shadow-[0px_0px_15px_#ffffff1c] text-white text-[1.4rem] transition-transform duration-200 hover:-translate-y-1.5 hover:text-(--p-primary-500)">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
             </div>
         </div>
-    </section>
+
+        <form class="bg-[#202327] shadow-[0px_0px_25px_#ffffff12] rounded-2xl p-[38px]">
+            <div class="flex flex-col gap-2 mb-5">
+                <label for="cf-name" class="font-mono text-base text-gray-400 tracking-wide">Name</label>
+                <input id="cf-name" name="name" type="text" placeholder="Your name" required ngModel class="bg-[#2a2d32] text-white rounded-lg px-3.5 py-3 text-[14.5px] placeholder:text-gray-500 outline-none transition focus:ring-2 focus:ring-(--p-primary-300)" />
+            </div>
+            <div class="flex flex-col gap-2 mb-5">
+                <label for="cf-email" class="font-mono text-base text-gray-400 tracking-wide">Email</label>
+                <input id="cf-email" name="email" type="email" placeholder="you@example.com" required ngModel class="bg-[#2a2d32] text-white rounded-lg px-3.5 py-3 text-[14.5px] placeholder:text-gray-500 outline-none transition focus:ring-2 focus:ring-(--p-primary-300)" />
+            </div>
+            <div class="flex flex-col gap-2 mb-5">
+                <label for="cf-message" class="font-mono text-base text-gray-400 tracking-wide">Message</label>
+                <textarea id="cf-message" name="message" placeholder="Tell me about the project..." required ngModel class="bg-[#2a2d32] text-white rounded-lg px-3.5 py-3 text-[14.5px] placeholder:text-gray-500 outline-none transition focus:ring-2 focus:ring-(--p-primary-300) min-h-[120px] resize-y"></textarea>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg font-medium text-sm transition duration-200 bg-(--p-primary-500) text-white hover:brightness-110 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed">
+                {{ 'Send Message' }}
+            </button>
+        </form>
+    </div>
 </section>

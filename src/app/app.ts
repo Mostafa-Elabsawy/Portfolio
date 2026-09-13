@@ -13,7 +13,7 @@ import { Footer } from './components/footer/footer';
 
 @Component({
   selector: 'app-root',
-  imports: [Navbar, Hero, Trash, Projects, AboutMe, Services, AnimateOnScrollModule, Contact,Footer],
+  imports: [Navbar, Hero, Projects, AboutMe, Services, AnimateOnScrollModule, Contact,Footer],
   templateUrl: './app.html',
   standalone: true,
   styleUrl: './app.css',

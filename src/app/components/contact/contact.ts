@@ -3,7 +3,7 @@ import { ButtonDirective } from "primeng/button";
 
 @Component({
   selector: 'app-contact',
-  imports: [ButtonDirective],
+  imports: [],
   templateUrl: './contact.html',
   styleUrl: './contact.css',
 })

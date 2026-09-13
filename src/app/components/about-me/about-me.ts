@@ -6,7 +6,7 @@ import {  AnimateOnScrollModule } from 'primeng/animateonscroll';
 @Component({
   selector: 'app-about-me',
   standalone: true,
-  imports: [RouterOutlet, RouterModule, AnimateOnScrollModule],
+  imports: [RouterOutlet, RouterModule],
   templateUrl: './about-me.html',
   styleUrl: './about-me.css',
 })

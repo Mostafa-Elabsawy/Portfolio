@@ -6,12 +6,13 @@ import { NgClass } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 import { ToolbarModule } from 'primeng/toolbar';
 import { StyleClassModule } from 'primeng/styleclass';
-
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-navbar',
   templateUrl: './navbar.html',
   styleUrl: './navbar.css',
+  standalone: true,
   imports: [
     StyleClassModule,
     ToolbarModule,
@@ -20,6 +21,7 @@ import { StyleClassModule } from 'primeng/styleclass';
     AvatarModule,
     InputTextModule,
     RippleModule,
+    CommonModule,
   ],
 })
 export class Navbar {
@@ -41,13 +43,12 @@ export class Navbar {
   // }
   activetab = signal<string | null>(null);
   menuOpen: WritableSignal<boolean> = signal(true);
-  Toggle()
-  {
-    this.menuOpen.update((v : boolean)   => !v);
+  Toggle() {
+    this.menuOpen.update((v: boolean) => !v);
   }
 
   scrollTo(section: string) {
     this.activetab.set(section);
-    document.getElementById(section)?.scrollIntoView({ behavior: 'smooth', block:'start'});
+    document.getElementById(section)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 }
